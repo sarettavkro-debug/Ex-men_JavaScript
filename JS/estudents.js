@@ -199,7 +199,7 @@ document.getElementById("user-role").value = user.role;
 document.getElementById("user-password").value = user.password;
 }
 
-export function resetUserForm() {
+export function resetestudentsForm() {
 editingUserId = null;
 
 const form = document.getElementById("user-crud-form");
@@ -211,7 +211,7 @@ if (heading) heading.textContent = "Nuevo usuario";
 if (idInput) idInput.readOnly = false;
 }
 
-export function renderestudentsTable(state) {
+export function renderEstudentsTable(state) {
 const tableBody = document.getElementById("estudents-table-body");
 if (!tableBody) return;
 
@@ -222,8 +222,8 @@ tableBody.innerHTML = state.estudents
         <td>${escapeHtml(user.id)}</td>
         <td><strong>${escapeHtml(user.fullName)}</strong></td>
         <td>${escapeHtml(user.email)}</td>
-        <td>${escapeHtml(user.phone)}</td>
-        <td>${escapeHtml(user.role)}</td>
+        <td>${escapeHtml(user.genero)}</td>
+        <td>${escapeHtml(user.nacimiento)}</td>
         <td>
             <button type="button" class="action-btn-edit" data-action="edit" data-id="${escapeHtml(user.id)}">
             Actualizar

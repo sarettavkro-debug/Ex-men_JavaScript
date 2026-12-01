@@ -1,4 +1,5 @@
 import { loadStore } from "./store.js";
+import { initestudentsModule, renderEstudentsTable, resetestudentsForm } from "./estudents.js";
 import { loginUser, logoutUser, canAccessView, syncAuthUI } from "./auth.js";
 import "./components.js";
 import { initUsersModule, renderUsersTable, resetUserForm } from "./users.js";

@@ -11,6 +11,23 @@ const initialData = {
         password: "Acme2026!"
     }
     ],
+    estudents: [
+    {
+        id: "1020304050",
+        fullName: "Valeer Caro",
+        email: "Vaeekrt@acmeschool.edu.co",
+        role: "Femenino",
+        password: "02-03-2000"
+    },
+    {
+        id: "1020304050",
+        fullName: "Viviana Caro",
+        email: "Ola@acmeschool.edu.co",
+        role: "Femenino",
+        password: "02-03-2000"
+    }
+    ],
+
     exams: [
     {
         id: "exam-mat",
