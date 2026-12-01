@@ -21,6 +21,9 @@
         <button type="button" class="nav-link" data-view="exams" data-auth-only="true">
         Exámenes
         </button>
+        <button type="button" class="nav-link" data-view="estudents" data-auth-only="true">
+        Estudiantes
+        </button>
     </nav>
 
     <div class="topbar-actions">
@@ -81,17 +84,6 @@
                 name="studentId"
                 type="text"
                 placeholder="ej. 1234567890"
-                required
-            />
-            </div>
-
-            <div class="field-group">
-            <label for="student-name">Escriba su nombre completo:</label>
-            <input
-                id="student-name"
-                name="studentName"
-                type="text"
-                placeholder="ej. Sara Villanueva"
                 required
             />
             </div>
@@ -331,6 +323,70 @@
         </div>
         </div>
     </section>
+
+    <section id="view-estudents" class="screen is-hidden" aria-labelledby="estudents-title">
+    <div class="frame-card admin-card">
+        <h2 id="estudents-title" class="admin-title">Gestión de estudiantes</h2>
+
+        <div class="lavender-panel">
+        <h2 id="user-form-heading" class="panel-subtitle">Nuevo estudiante</h2>
+        <form id="user-crud-form" class="grid-3">
+            <div class="field-group">
+            <label for="user-id">Número de identificación</label>
+            <input id="user-id" name="id" type="text" placeholder="1020304050" required />
+            </div>
+
+            <div class="field-group">
+            <label for="user-fullname">Nombre completo</label>
+            <input id="user-fullname" name="fullName" type="text" placeholder="Ana María Gómez" required />
+            </div>
+
+            <div class="field-group">
+            <label for="user-email">Email</label>
+            <input id="user-email" name="email" type="email" placeholder="ana@acmeschool.edu" required />
+            </div>
+
+            <div class="field-group">
+            <label for="user-role">Género</label>
+            <select id="user-role" name="role" required>
+                <option value="Docente">Femenino</option>
+                <option value="Administrativo">Masculino</option>
+            </select>
+            </div>
+
+            <div class="field-group">
+                <label for="user-phone">Fecha de nacimiento</label>
+                <input id="user-phone" name="phone" type="text" placeholder="22-01-2007" required />
+            </div>
+
+            <div class="form-actions-row span-all">
+            <button type="submit" class="btn-purple">Guardar estudiante</button>
+
+        <button type="button" id="reset-user-form-btn" class="btn-outline-purple">Cancelar / Limpiar</button>
+            </div>
+        </form>
+        </div>
+
+
+        <h2 class="section-label">Usuarios registrados</h2>
+        <div class="table-wrap">
+        <table class="data-table">
+            <thead>
+            <tr>
+                <th>Identificación</th>
+                <th>Nombre completo</th>
+                <th>Email</th>
+                <th>Género</th>
+                <th>Nacimiento</th>
+                <th>Acciones</th>
+            </tr>
+            </thead>
+            <tbody id="estudents-table-body"></tbody>
+        </table>
+        </div>
+    </div>
+    </section>
+
 </main>
 
 <script type="module" src="./JS/app.js"></script>
