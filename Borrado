@@ -1,0 +1,13 @@
+
+Se borró del formulario de identificación:
+
+<div class="field-group">
+            <label for="student-name">Escriba su nombre completo:</label>
+            <input
+                id="student-name"
+                name="studentName"
+                type="text"
+                placeholder="ej. Sara Villanueva"
+                required
+            />
+            </div>
